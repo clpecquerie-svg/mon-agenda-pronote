@@ -8,7 +8,7 @@ c = pronotepy.Client.token_login(creds["pronote_url"], creds["username"], creds[
 new_creds = json.dumps(c.export_credentials())
 
 repo = os.environ["GITHUB_REPOSITORY"]
-api_base = "https://api.github.com/repos/{repo}
+api_base = f"https://api.github.com/repos/{repo}"
 headers = {"Authorization": f"Bearer {os.environ['GH_PAT']}", "Accept": "application/vnd.github+json"}
 pub = requests.get(f"{api_base}/actions/secrets/public-key", headers=headers).json()
 pk = public.PublicKey(pub["key"].encode("utf-8"), encoding.Base64Encoder())
