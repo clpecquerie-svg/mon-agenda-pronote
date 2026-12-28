@@ -33,7 +33,7 @@ for i, l in enumerate(lessons):
     room = (l.classroom or "").replace(",", "\\,")
     prof = (l.teacher_name or "").replace(",", "\\,")
    s_utc = l.start.strftime("%Y%m%dT%H%M%S")
-e_utc = l.end.strftime("%Y%m%dT%H%M%S")
+   e_utc = l.end.strftime("%Y%m%dT%H%M%S")
     clean_uid = "".join(ch for ch in str(l.id) if ch.isalnum()) + f"-{i}@pronote"
     event = [
         "BEGIN:VEVENT",
