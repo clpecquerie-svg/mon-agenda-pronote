@@ -8,7 +8,7 @@ new_creds = json.dumps(c.export_credentials())
 
 repo = os.environ["GITHUB_REPOSITORY"]
 headers = {"Authorization": f"Bearer {os.environ['GH_PAT']}", "Accept": "application/vnd.github+json"}
-pub = requests.get(f"https://github.com{repo}/actions/secrets/public-key", headers=headers).json()
+ub = requests.get(f"https://github.com{repo}/actions/secrets/public-key", headers=headers).json()
 pk = public.PublicKey(pub["key"].encode("utf-8"), encoding.Base64Encoder())
 encrypted = b64encode(public.SealedBox(pk).encrypt(new_creds.encode("utf-8"))).decode("utf-8")
 requests.put(f"https://github.com{repo}/actions/secrets/PRONOTE_CREDS", headers=headers, json={"encrypted_value": encrypted, "key_id": pub["key_id"]})
