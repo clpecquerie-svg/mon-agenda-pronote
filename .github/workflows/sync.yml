@@ -1,0 +1,26 @@
+name: Synchro Pronote
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pronotepy requests pynacl
+      - env:
+          PRONOTE_CREDS: ${{ secrets.PRONOTE_CREDS }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: python sync.py
+      - run: |
+          git config user.name "Pronote Bot"
+          git config user.email "bot@example.com"
+          git add pronote.ics
+          git commit -m "Mise a jour emploi du temps" || exit 0
+          git push
