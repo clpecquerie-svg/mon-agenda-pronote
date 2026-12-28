@@ -58,4 +58,31 @@ for subj, events in by_subject.items():
     cal = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Pronote Sync//FR", f"X-WR-CALNAME:{subj}", "X-WR-TIMEZONE:Europe/Paris"] + events + ["END:VCALENDAR"]
     with open(fname, "w", encoding="utf-8") as f:
         f.write("\n".join(cal))
+homeworks = c.homework(today, today + datetime.timedelta(days=30))
+hw_events = []
+for j, hw in enumerate(homeworks):
+    if hw.done:
+        continue
+    subj = hw.subject.name if hw.subject else "Devoir"
+    desc = (hw.description or "").replace("\r\n", "\\n").replace("\n", "\\n").replace(",", "\\,")
+    is_eval = getattr(hw, "is_evaluation", False) or any(w in desc.lower() for w in ["évaluation", "evaluation", "contrôle", "controle", "ds ", "interrogation"])
+    prefix = "🚨 CONTRÔLE - " if is_eval else "📚 Devoir - "
+    title = f"{prefix}{subj}".replace(",", "\\,")
+    eve = hw.date - datetime.timedelta(days=1)
+    start_str = eve.strftime("%Y%m%d") + "T173000"
+    end_str = eve.strftime("%Y%m%d") + "T180000"
+    clean_uid = "".join(ch for ch in str(getattr(hw, "id", j)) if ch.isalnum()) + f"-hw{j}@pronote"
+    hw_events.extend([
+        "BEGIN:VEVENT",
+        f"UID:{clean_uid}",
+        f"DTSTAMP:{datetime.datetime.now(utc).strftime('%Y%m%dT%H%M%SZ')}",
+        f"DTSTART:{start_str}",
+        f"DTEND:{end_str}",
+        f"SUMMARY:{title}",
+        f"DESCRIPTION:{desc}",
+        "END:VEVENT"
+    ])
 
+hw_cal = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Pronote Sync//FR", "X-WR-CALNAME:Devoirs & Controles", "X-WR-TIMEZONE:Europe/Paris"] + hw_events + ["END:VCALENDAR"]
+with open("matieres/devoirs.ics", "w", encoding="utf-8") as f:
+    f.write("\n".join(hw_cal))
