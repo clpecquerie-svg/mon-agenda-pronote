@@ -32,8 +32,8 @@ for i, l in enumerate(lessons):
     subj = l.subject.name if l.subject else "Cours"
     room = (l.classroom or "").replace(",", "\\,")
     prof = (l.teacher_name or "").replace(",", "\\,")
-    s_utc = l.start.replace(tzinfo=paris).astimezone(utc).strftime("%Y%m%dT%H%M%SZ")
-    e_utc = l.end.replace(tzinfo=paris).astimezone(utc).strftime("%Y%m%dT%H%M%SZ")
+   s_utc = l.start.strftime("%Y%m%dT%H%M%S")
+e_utc = l.end.strftime("%Y%m%dT%H%M%S")
     clean_uid = "".join(ch for ch in str(l.id) if ch.isalnum()) + f"-{i}@pronote"
     event = [
         "BEGIN:VEVENT",
