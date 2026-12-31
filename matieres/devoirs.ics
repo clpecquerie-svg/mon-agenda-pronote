@@ -4,56 +4,56 @@ PRODID:-//Pronote Sync//FR
 X-WR-CALNAME:Devoirs & Controles
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
-UID:147ZGQ6AqXyBDlqVtrhriFBwUS60dzNDYpc9FcieI9uc-hw0@pronote
-DTSTAMP:20261231T202712Z
+UID:147EVJHYjT1sHp570pdM7amIUth1ucEaOEmUEZuKS7k-hw0@pronote
+DTSTAMP:20261231T212628Z
 DTSTART:20270105T173000
 DTEND:20270105T180000
 SUMMARY:🚨 CONTRÔLE - FRANCAIS
 DESCRIPTION:Évaluation - narration interne d'un personnage du Paysan parvenu (joué en classe ou vidéo projetée). Voir le tableau déposé en pj dans le travail à faire pour le 20.11.
 END:VEVENT
 BEGIN:VEVENT
-UID:147zz4CrQAyn27pwFQaD6ma738tER67dk0DKAXEDnK9fA-hw1@pronote
-DTSTAMP:20261231T202712Z
+UID:1471W3OG01F46zuq0Ghi8ZxPUC8TKla2S1pUEH8mPMBE-hw1@pronote
+DTSTAMP:20261231T212628Z
 DTSTART:20270103T173000
 DTEND:20270103T180000
 SUMMARY:📚 Devoir - ESPAGNOL LV2
 DESCRIPTION:1) Haz la sopa de letras del presente de indicativo e indica los infinitivos de los verbos. Vois la PJ sur le présent de l'indicatif. 2) Completa el cuestionario sobre Navidad (busca en Reverso las palabras que no conoces). 3) Escucha lengua española: películas\, series\, canciones\, reels\, documentales\, Karambolage de Arte...\, por ejemplo sobre las fiestas de fin de año y de principio de año. ¡Que descanses y disfrutes de las vacaciones! ¡Felices fiestas!
 END:VEVENT
 BEGIN:VEVENT
-UID:147guSyh32vAMQ7dDJcSTXE6NaRPN2zEooL85RJBcPI6tc-hw2@pronote
-DTSTAMP:20261231T202712Z
+UID:147yGvpcjDooOlqpNg4ZTb3nFM4zfOLM03LimKfR3MELs-hw2@pronote
+DTSTAMP:20261231T212628Z
 DTSTART:20270103T173000
 DTEND:20270103T180000
 SUMMARY:📚 Devoir - ESPAGNOL LV2
 DESCRIPTION:2) Fais le questionnaire en ligne https://wordwall.net/es/resource/26824357/la-navidad-cuestionario (La Navidad cuestionario\npor Mariavictoriapo)
 END:VEVENT
 BEGIN:VEVENT
-UID:147qDIwS5f3MpCsqiUCpYF2pthUzqb7lxTxIALyRjGKc-hw4@pronote
-DTSTAMP:20261231T202712Z
+UID:147B7DYiBGBr02N9MLqWXk67V0p0bLxuBsivYpYxnHhAMs-hw4@pronote
+DTSTAMP:20261231T212628Z
 DTSTART:20270106T173000
 DTEND:20270106T180000
 SUMMARY:🚨 CONTRÔLE - ESPAGNOL LV2
 DESCRIPTION:Apprends la dernière leçon sur la légende du colibri et révise les précédentes (exceptionnellement en PJ).
 END:VEVENT
 BEGIN:VEVENT
-UID:14708QIS44UzXMCF5nIuYzWj6WUulHLdJt6Lll8zZ3KA-hw5@pronote
-DTSTAMP:20261231T202712Z
+UID:147CnI7xBtBL3u2dq51Ko2aAAVvf3Hqb6RvtWa7uosOUw-hw5@pronote
+DTSTAMP:20261231T212628Z
 DTSTART:20270114T173000
 DTEND:20270114T180000
 SUMMARY:📚 Devoir - PHYSIQUE-CHIMIE
 DESCRIPTION:DS3 à préparer (sur tout le chapitre C4)
 END:VEVENT
 BEGIN:VEVENT
-UID:147JdqFXdmmYRyPN1diKYjdu6wmRyJzEdbvATowN58Jps-hw6@pronote
-DTSTAMP:20261231T202712Z
+UID:147FBy03IxZVwWxDV2tYe7Lv74oxFVAofrLpuXcQiwps-hw6@pronote
+DTSTAMP:20261231T212628Z
 DTSTART:20270107T173000
 DTEND:20270107T180000
 SUMMARY:📚 Devoir - PHYSIQUE-CHIMIE
 DESCRIPTION:exercices 7 p270\, 18 p273 + revoir les cours 1\, 2\, 3 du chapitre C4 "propriétés de la lumière"
 END:VEVENT
 BEGIN:VEVENT
-UID:147tc49j8gs6wJep59riZq8sO3n2cnqiZVsoImlvRIlo-hw7@pronote
-DTSTAMP:20261231T202712Z
+UID:147RgS44PM9YwRsc0O7kW8tBpGztCYim5tOyHun17CW98-hw7@pronote
+DTSTAMP:20261231T212628Z
 DTSTART:20270104T173000
 DTEND:20270104T180000
 SUMMARY:📚 Devoir - SCIENCES VIE & TERRE
